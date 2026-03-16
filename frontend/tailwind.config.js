@@ -1,0 +1,5 @@
+module.exports = {
+  content: ['./pages/**/*.{js,jsx}', './components/**/*.{js,jsx}', './layouts/**/*.{js,jsx}'],
+  theme: { extend: { colors: { brand: '#ff6a00' } } },
+  plugins: []
+};
